@@ -1,0 +1,19 @@
+{
+  "name": "layered-architecture-with-di-app",
+  "version": "1.0.0",
+  "description": "User registration app with layered architecture, interfaces, and dependency injection",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongodb": "^5.7.0",
+    "bcrypt": "^5.1.0",
+    "nodemailer": "^6.9.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
